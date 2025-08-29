@@ -21,3 +21,13 @@ fs.stat(inputFilePath)
   .catch((error) => {
     console.error('Error encountered:', error);
   });
+
+
+  // Logical Error: Missing error handling for 'ENOENT' code in fs.stat callback
+  // .catch((error) => {
+  //   if (error.code == 'ENOENT') {
+  //     console.error('File not found:', inputFilePath);
+  //   } else {
+  //     console.error('Error encountered:', error);
+  //   }
+  // })
