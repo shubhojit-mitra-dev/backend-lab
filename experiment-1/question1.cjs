@@ -29,3 +29,11 @@ function greet1(name) {
 
 module.exports.greet1 = greet1;
 
+
+
+// 1. Syntax Error: Using reserved keyword 'exports' as a variable name
+// const exports = { greet1 };
+// module.exports = exports;
+
+// 2. Logical Error: Exporting a constant value instead of a function
+// module.exports.nestedObject1 = { firstLevel: 'Hello World!' };
