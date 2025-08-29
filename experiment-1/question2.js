@@ -59,3 +59,25 @@ async function testFunction(filePath) {
 
 testFunction(filePath);
 
+
+
+// 1. Syntax Error: Missing await keyword
+// const data = fs.promises.stat(filePath)
+//   .then(() => fs.promises.readFile(filePath, 'utf8'))
+//   .catch(err => {
+//       throw new Error(`Error encountered: ${err}`);
+//   });
+// console.log('Written data:', data);
+
+// 2. Syntax Error: Missing try-catch block
+// const data = await fs.promises.readFile(filePath, 'utf8');
+// console.log('Written data:', data);  // What if readFile fails?
+
+// 3. Logical Error: Mixing async/await and promises
+// const data = await fs.promises.readFile(filePath, 'utf8')
+//   .then(data => {
+//       console.log('Written data:', data);  // This will not work
+//   })
+//   .catch(err => {
+//       throw new Error(`Error encountered: ${err}`);
+//   });
