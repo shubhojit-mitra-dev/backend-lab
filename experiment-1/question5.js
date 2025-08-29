@@ -28,3 +28,20 @@ async function writeFileWithStream(filePath, data) {
 const filePath = './constants/output.txt';
 const data = 'Hello, Node.js!';
 writeFileWithStream(filePath, data);
+
+
+// Logical Error: Missing error handling for 'finish' event
+// writeStream.on('finish', () => console.log('data successfully written!'));
+
+// Logical Error: Missing error handling for 'error' event
+// writeStream.on('error', reject);
+
+// Logical Error: Missing success message for 'end' event
+// writeStream.on('end', resolve);
+
+// Logical Error: Missing error handling for 'ENOENT' code
+// if (error.code == 'ENOENT') {
+//   // ...
+// } else {
+//   console.error('Error writing file:', error);
+// }
