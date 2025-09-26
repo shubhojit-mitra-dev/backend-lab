@@ -1,0 +1,13 @@
+{
+  "execMap": {
+    "js": "node --experimental-modules"
+  },
+  "ignore": [
+    ".git",
+    "node_modules/**/node_modules"
+  ],
+  "watch": [
+    "./src"
+  ],
+  "ext": "js"
+}
